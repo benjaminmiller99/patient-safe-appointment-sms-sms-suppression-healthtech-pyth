@@ -46,3 +46,7 @@ That's the minimal setup. Before you run this in production, the details below a
 **Patient Safe Appointment SMS SMS Suppression Healthtech Pyth: SMS (required for real sending)**
 - **Patient Safe Appointment SMS SMS Suppression Healthtech Pyth:** In many carrier/region combinations, delivery requires a **pre-approved template and signature**. Register once with `POST /v1/sms/template/create` and `POST /v1/sms/signature/create`, then send with the template id.
 - **Patient Safe Appointment SMS SMS Suppression Healthtech Pyth:** Sandbox or test numbers may work without that setup. Production traffic usually will not.
+
+## Further reading
+
+- [SMS OTP 2FA Approval Reminders: Suppression Checks With Separate Delivery Evidence](docs/sms-otp-2fa-approval-reminders-suppression-checks-iaylme.md)
